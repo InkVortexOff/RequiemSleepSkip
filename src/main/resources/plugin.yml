@@ -1,0 +1,18 @@
+name: RequiemSleepSkip
+version: '${project.version}'
+main: com.requiem.sleepskip.RequiemSleepSkip
+api-version: '1.21'
+description: Голосование за пропуск ночи
+author: InkVortexOff
+commands:
+  sleep:
+    description: Голос за пропуск ночи
+    usage: /sleep
+  rss:
+    description: Перезагрузка конфига
+    usage: /rss
+    permission: requiem.sleepskip.reload
+permissions:
+  requiem.sleepskip.reload:
+    description: Перезагрузка конфига
+    default: op

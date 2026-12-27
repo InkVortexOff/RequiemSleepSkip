@@ -1,0 +1,22 @@
+# RequiemSleepSkip - Конфигурация
+
+# Режим подсчёта голосов:
+#   "percent" - процент от онлайн-игроков
+#   "amount"  - точное количество голосов
+mode: "percent"
+
+# Процент игроков needed (если mode: "percent")
+percent: 10
+
+# Количество голосов needed (если mode: "amount")
+amount: 10
+
+# За сколько секунд ночь сменится на день (плавное ускорение)
+skip-seconds: 20
+
+# Сообщения (поддержка & и &#rrggbb)
+# Переменные: %player% %current% %required%
+message-vote: "&#ffd700%player% &7проголосовал за ночь. &#ffd700[%current%/%required%]"
+message-start: "&#00ff00Достаточно голосов! Ночь ускоряется..."
+message-done: "&#00ff00Ночь пропущена!"
+message-actionbar: "&#ffd700Ночь пропускается... &#00ff00%percent%%"
